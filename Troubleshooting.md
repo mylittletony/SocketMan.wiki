@@ -1,4 +1,4 @@
-#You can run SocketMan in the foreground in order to troubleshoot different issues.
+> You can run SocketMan in the foreground in order to troubleshoot different issues.
 
 Before you run it in the foreground, make sure has been stopped.
 
