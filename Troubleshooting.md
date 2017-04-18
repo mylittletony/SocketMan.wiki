@@ -11,3 +11,7 @@ After this, you can start it in the foreground
 **404 Message**
 
 `DEBUG http.c:315: Could not initialize, device not found (404).`
+
+1) If this device was previously initialised, you will need to reset it from CT.
+2) Check that the right MAC address is added to your location.
+3) Check your Location Security Settings - http://docs.cucumberwifi.io/article/454-device-security-levels
