@@ -10,4 +10,4 @@ After this, you can start it in the foreground
 
 **404 Message**
 
-DEBUG http.c:315: Could not initialize, device not found (404).
+`DEBUG http.c:315: Could not initialize, device not found (404).`
