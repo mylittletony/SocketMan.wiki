@@ -7,3 +7,7 @@ Before you run it in the foreground, make sure has been stopped.
 After this, you can start it in the foreground
 
 ```/usr/bin/socketman --config=/etc/socketman```
+
+**404 Message**
+
+DEBUG http.c:315: Could not initialize, device not found (404).
