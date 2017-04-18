@@ -23,6 +23,6 @@ After this, you can start it in the foreground
 
 **Data could not be sent (0)**
 
-1) Make sure you have a working internet connection.
+1) Check your internet connection.
 2) Make sure you have libcurl 7.53.1 installed. 7.52.1 has a known bug which prevents SM cached data from beeing sent.
 
