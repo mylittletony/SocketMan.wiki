@@ -33,8 +33,11 @@ If the device is a single radio, don't add the second element
   switch:   ["0t 2 3 4 5", "0t 1"]
 ```
 Define the switch config. This will create the switch block and add the switch_vlans.
+
 The first block ```"0t 2 3 4 5"``` is vlan1 and ```"0t 1"``` vlan2 - which are linked to eth0.1 (lan) and eth0.2 (wan)
+
 You can look at ```/etc/config/network``` to see if your device has a switch.
+
 If your device does not have a switch, you don't need to add this.
 
 ```
