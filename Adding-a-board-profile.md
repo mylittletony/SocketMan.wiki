@@ -16,6 +16,7 @@ belkin_ac1750db:
 ```
 
 This is the name of your device as found in ```/tmp/sysinfo/model```
+
 This needs to be all lowercase and use underscore where there's a space.
 
 ```
@@ -26,7 +27,8 @@ Specify the LAN and WAN interface.
 ```
 radios:   ["radio1", "radio0"]
 ```
-```"radio1"``` is the 2.4GHz, while the second element ```"radio0``` is the 5GHz
+```"radio1"``` is the 2.4GHz, while the second element ```"radio0"``` is the 5GHz
+
 If the device is a single radio, don't add the second element
 
 ```
@@ -44,3 +46,4 @@ If your device does not have a switch, you don't need to add this.
   require_mode: "ac"
 ```
 If the device is 11ac, you need to specify this in the config.
+
