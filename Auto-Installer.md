@@ -15,7 +15,7 @@ c) Enough space on the device to install the packages and dependencies - 8 MB wi
 
 d) You need to make sure the device can communicate with the OpenWRT/LEDE package repository
 
-### Installation :
+## Installation:
 
 1) Connect to your device via SSH.
 
@@ -46,11 +46,12 @@ In case you haven't changed any networks settings, the IP should be 192.168.1.1 
 6) Add the device to your Cucumber Location
 
 If you are not familiar with the process, you can find more details [Here](http://docs.cucumberwifi.io/article/85-adding-a-box-to-cucumber-tony) 
+
 You are all set!
 
 
 
-### Troubleshooting 
+## Troubleshooting:
 
 If you find that your device is not initialising, it might be because the board profile is not added to our database.
 
