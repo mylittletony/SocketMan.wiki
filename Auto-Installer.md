@@ -35,7 +35,7 @@ In case you haven't changed any networks settings, the IP should be 192.168.1.1 
 
 4) Install SocketMan
 
-`curl -k https://s3-eu-west-1.amazonaws.com/cucumber-feed/installer/installer | ash`
+`curl -k https://s3-eu-west-1.amazonaws.com/cucumber-feed/installer/install | ash`
 
 
 5) Make sure Socketman is running.
