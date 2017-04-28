@@ -55,9 +55,10 @@ DEBUG http.c:228: Data could not be sent (0)
         "survey": 0,
         "no-cache": 1
 }
+```
+
 * There is no way to do this from CT, so that config might get overwritten by CT if you reset it.
 * That config will get send by CT, and you cannot get it in any other way.
-```
 
 
 > **Error opening file!**
