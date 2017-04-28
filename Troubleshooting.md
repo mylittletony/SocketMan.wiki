@@ -33,12 +33,29 @@ DEBUG http.c:228: Data could not be sent (0)
 1. Check your internet connection.
 1. Make sure you have libcurl 7.53.1 installed. In 7.52.1 there is a known bug which prevents SM cached data from beeing sent.
 
-- If you can't upgrade to the latest curl version, add ```"no-cache": 1``` to /etc/socketman so that the end your config looks like this
+- If you can't upgrade to the latest curl version, add ```"no-cache": 1``` to /etc/socketman so that your config looks similar to this
 ```
+{
+        "username": "AAAAAAAAAAA",
+        "password": "AAAAAAAAAAA",
+        "topic": "tpc_fhbiAQcWmBhlVFqDdRHiKOmFOixoyWtxgrqptTvCPyQTedWW",
+        "key": "key_ALCCoCEXoPZABTGDDDDKySCZwLK",
+        "api_url": "https://api.puffin.ly/v1",
+        "stats_url": "https://api.ctapp.io/api/v2/collector",
+        "mac": "AA-DE-11-44-22-AA",
+        "mqtt_host": "sync.puffin.ly",
+        "token": "pubt_aaabbbwyVdcfOLLdyQQQTFFFfrfpuO",
+        "port": 443,
+        "monitor": 15,
+        "sleep": 60,
+        "tls": true,
+        "cacrt": "/etc/cacrt.pem",
+        "debug": false,
         "scan": 1,
         "survey": 0,
         "no-cache": 1
 }
+
 ```
 
 
