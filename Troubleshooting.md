@@ -33,7 +33,7 @@ DEBUG http.c:228: Data could not be sent (0)
 1. Check your internet connection.
 1. Make sure you have libcurl 7.53.1 installed. In 7.52.1 there is a known bug which prevents SM cached data from beeing sent.
 
-- If you can't upgrade to the latest curl version, add ```"no-cache": 1``` to /etc/socketman so that your config looks like this
+- If you can't upgrade to the latest curl version, add ```"no-cache": 1``` to /etc/socketman so that the end your config looks like this
 ```
         "scan": 1,
         "survey": 0,
