@@ -85,3 +85,31 @@ config interface 'wan'
 You can leave the lan if you so require. You might need to change 'eth0' to something else, depending on your device type.
 
 Reboot the box, unplug your ethernet cable and make sure it's connected to the Internet.
+
+### Check it's online
+
+Once you've rebooted it, figure out what IP the WAN port has, then ping it:
+
+```
+ping 10.0.1.123
+1 packets transmitted, 1 packets received, 0% packet loss
+```
+
+You should be able to ssh via the new IP:
+
+```
+ssh root@10.0.1.123
+root@10.0.1.123's password:
+
+BusyBox v1.25.1 () built-in shell (ash)
+
+     _________
+    /        /\      _    ___ ___  ___
+   /  LE    /  \    | |  | __|   \| __|
+  /    DE  /    \   | |__| _|| |) | _|
+ /________/  LE  \  |____|___|___/|___|                      lede-project.org
+ \        \   DE /
+  \    LE  \    /  -----------------------------------------------------------
+   \  DE    \  /    Reboot (17.01.1, r3316-7eb58cf109)
+    \________\/    -----------------------------------------------------------
+```
