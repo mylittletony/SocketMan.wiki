@@ -9,11 +9,13 @@ What the script will do:
 
 a) An OpenWRT/LEDE device.
 
-b) The device needs to have a working internet connection.
+b) A WAN Port, as this is requered for the MAC address.
 
-c) Enough space on the device to install the packages and dependencies - 8 MB will do.
+c) The device needs to have a working internet connection.
 
-d) You need to make sure the device can communicate with the OpenWRT/LEDE package repository
+d) Enough space on the device to install the packages and dependencies - 8 MB will do.
+
+e) You need to make sure the device can communicate with the OpenWRT/LEDE package repository
 
 ## Installation:
 
