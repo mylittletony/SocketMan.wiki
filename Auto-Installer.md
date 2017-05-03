@@ -9,7 +9,7 @@ What the script will do:
 
 a) An OpenWRT/LEDE device.
 
-b) A WAN Port, as this is requered for the MAC address.
+b) A WAN interface.
 
 c) The device needs to have a working internet connection.
 
