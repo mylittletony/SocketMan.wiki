@@ -47,6 +47,7 @@ In case you haven't changed any networks settings, the IP should be 192.168.1.1 
 
 6) Add the device to your Cucumber Location
 
+The WAN mac found is located in `/etc/mac` , which you can use when adding your device to CT.
 If you are not familiar with the process, you can find more details [Here](http://docs.cucumberwifi.io/article/85-adding-a-box-to-cucumber-tony) 
 
 You are all set!
