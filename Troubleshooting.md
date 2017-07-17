@@ -8,6 +8,14 @@ After this, you can start it in the foreground
 `/usr/bin/socketman --config=/etc/socketman`
 
 ## 
+> **0 Message**
+```
+DEBUG http.c:277: Initializing against https://api.ctapp.io/api/v2/init
+DEBUG http.c:315: Could not initialize, device not found (0).
+DEBUG http.c:277: Initializing against https://api.ctapp.io/api/v2/init
+DEBUG http.c:315: Could not initialize, device not found (0).
+```
+1. You do not have a working internet connection. This might be due to the missing WAN interface or the cable not being plugged in.
 
 > **404 Message**
 
