@@ -30,6 +30,7 @@ DEBUG http.c:315: Could not initialize, device not found (404).
 1. Check that the right MAC address is added to your location.
 1. Check your Location Security Settings - <http://docs.cucumberwifi.io/article/454-device-security-levels/>
 
+If in doubt, reset the device from the dashboard!
 
 > **Data could not be sent (0)**
 ```
