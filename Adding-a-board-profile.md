@@ -1,6 +1,6 @@
 If you can't find your device on the board list, you can add it on your own.
 
-The profiles files can be found [Here](https://github.com/cucumber-tony/SocketMan/blob/master/boards.yml)
+The profiles files can be found [Here](https://github.com/mylittletony/SocketMan/blob/master/boards.yml)
 
 ```
 belkin_ac1750db:
