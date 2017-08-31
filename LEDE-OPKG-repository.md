@@ -27,4 +27,4 @@ opkg install socketman
 
 All set, ready to go!
 
-Alternatively, you can use the [installer](https://github.com/cucumber-tony/SocketMan/wiki/Auto-Installer) script which will do this for you automatically.
+Alternatively, you can use the [installer](https://github.com/mylittletony/SocketMan/wiki/Auto-Installer) script which will do this for you automatically.
