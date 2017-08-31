@@ -58,4 +58,4 @@ You are all set!
 
 If you find that your device is not initialising, it might be because the board profile is not added to our database.
 
-In this case, contact support via the dashboard or you can add your board yourself [here](https://github.com/cucumber-tony/SocketMan/blob/master/boards.yml)
+In this case, contact support via the dashboard or you can add your board yourself [here](https://github.com/mylittletony/SocketMan/blob/master/boards.yml)
