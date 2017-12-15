@@ -9,9 +9,9 @@ After this, you can start it in the foreground
 
 ## 
 > **Scripts, configs, ssh password, etc not arriving on the AP**
-```
+
 Make sure the device profile is added to https://github.com/mylittletony/SocketMan/blob/master/boards.yml
-```
+
 
 
 ## 
