@@ -8,6 +8,13 @@ After this, you can start it in the foreground
 `/usr/bin/socketman --config=/etc/socketman`
 
 ## 
+> **Scripts, configs, ssh password, etc not arriving on the AP**
+```
+Make sure the device profile is added to https://github.com/mylittletony/SocketMan/blob/master/boards.yml
+```
+
+
+## 
 > **0 Message**
 ```
 DEBUG http.c:277: Initializing against https://api.ctapp.io/api/v2/init
