@@ -17,7 +17,7 @@ belkin_ac1750db:
 
 This is the name of your device as found in ```/tmp/sysinfo/model```
 
-This needs to be all lowercase and use underscore where there's a space.
+*This needs to be all lowercase and use underscore where there's a space or hyphen (or other special character).*
 
 ```
 lan_wan:  ["eth0.1", "eth0.2"]
